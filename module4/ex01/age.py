@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+age = input("Please tell me your age: ")
+print(f"You are currently {age} years old.")
+y = 10
+while y <= 30:
+    print(f"In {y} years, you'll be {int(age)+y} years old.")
+    y += 10
+
